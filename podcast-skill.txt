@@ -1,0 +1,100 @@
+Description
+
+Turn one source (article, transcript, videopodcast text, PDF, URL) into a 20-minute Persian podcast episode script plus its full content pack - titles, description, chapters, 10 practical tweets, an HTML poster, a short trailer script and a Telegram post. Use when the user gives a source and asks for an episode or content pack.
+
+Source → Persian Episode + Content Pack
+
+One source in, one folder of ready-to-publish Persian content out. Everything is based ONLY on the source.
+
+Inputs
+Source a file path, a URL (use webfetch), or pasted text. Required.
+Show name, host name, call to action optional. If the user did not give them, do NOT ask. Use the placeholders [نام پادکست], [نام میزبان], [دعوت به اقدام].
+Output
+
+Create the folder episode-short-slug in the current directory with these files
+
+File	Content
+0-notes.md	Fact sheet from the source (internal, English is fine)
+1-script.md	20-minute Persian episode script
+2-titles-description.md	7 titles, podcast description, YouTube description with chapters
+3-tweets.md	10 practical Persian tweets
+4-poster.html	Self-contained poster, 1080×1350
+5-trailer.md	45–60 second Persian trailerreel script
+6-telegram.md	Short Persian Telegram post
+Hard rules (apply to every file)
+Source only. Every fact, number, name, quote and claim must come from the source. Never invent statistics, studies, quotes or stories. If you add an example to explain an idea, say clearly in the script that it is an example (e.g. «فرض کن…»).
+No ads. Remove all sponsor reads, ad breaks, discount codes, affiliate links, subscribelike requests and self-promotion that appear in the source. They never enter the notes or any output.
+Natural Persian. Fluent, spoken, human Persian (see the style guide below). Never a word-for-word translation.
+Honest hooks. Hooks and titles can be bold, but every promise must be delivered in the episode.
+Workflow (token-saving read the source ONCE)
+Step 1 — Fact sheet (0-notes.md)
+
+Read the source once. Write a compact fact sheet, then work only from this file
+
+The single core idea (one sentence)
+5–9 key points, each with its supporting facts, numbers, examples, quotes (with who said them)
+The most surprising fact or moment (hook material)
+Practical, actionable lessons (tweet material)
+Removed one line listing what adspromotions you dropped
+Source length check if the source has clearly less material than 20 minutes needs, write a note here and in your final reply. Fill the time with deeper explanation, examples marked as examples, and recaps — never with invented facts.
+Step 2 — Episode script (1-script.md)
+
+Target ~20 minutes spoken ≈ 2,400–2,800 Persian words. Write it section by section and append to the file, so the output never gets cut off.
+
+Structure
+
+Hook (first 30 seconds, ~70 words). Start with the most surprising fact, a sharp question, or the middle of a story. NO greeting, NO در این قسمت قراره… before the hook. Open a loop promise something the listener only gets at the end («آخر این قسمت می‌گم چرا…»).
+Short intro (~40 words). Now greet «سلام، من [نام میزبان] هستم و این [نام پادکست]ه.» One sentence on why this topic matters to the listener's own life.
+Body 4–6 sections. Each section = one key point from the notes. Inside each a concrete opener (story, number, scene) → the idea → why it matters for the listener → one example.
+Re-hooks. Every 3–4 minutes (start of each section), add a one-line hook that pulls the listener forward a question, a teaser of what's next, or «ولی اینجا یه چیز عجیب‌تر هست…».
+Payoff. Close the loop you opened in the hook.
+Ending (~60 words). Three-line summary in plain words, one question for the listener to think about, then [دعوت به اقدام].
+
+Format put section headings with approximate timestamps (## ۰۰۰۰ هوک). Mark pauses as (مکث) where useful. No bullet points inside spoken text — it is read aloud.
+
+Step 3 — Titles & description (2-titles-description.md)
+7 titles, each under 60 characters, each with a different angle curiosity gap, number, contrarian, how to, personal story, question, bold claim. Mark your top pick with ⭐ and one line on why.
+Podcast description (CastboxSpotify) hook line + 3–5 bullets of what the listener learns + one closing line. ~100 words.
+YouTube description hook in the first 2 lines (they show before more), a short paragraph, chapters with timestamps from the script, 3–5 hashtags.
+Step 4 — 10 tweets (3-tweets.md)
+Each tweet stands alone a reader who never heard the episode must get full value.
+Each teaches ONE practical thing the reader can use today.
+The first line is the hook — it must stop the scroll (surprising fact, sharp contrast, a mistake people make, a specific number).
+Max 280 characters. Informal Persian. At most one emoji. No hashtag soup (0–1 hashtag).
+Vary the hook types; never start two tweets the same way.
+Step 5 — Poster (4-poster.html)
+
+No image model needed build the poster as one self-contained HTML file.
+
+Size exactly 1080×1350 px, dir=rtl, font Vazirmatn via link href=httpsfonts.googleapis.comcss2family=Vazirmatnwght@400;700;900&display=swap rel=stylesheet.
+Content a huge hook line (max 8 words), the episode title, [نام پادکست], one small line «قسمت جدید».
+Design bold contrast, max 2–3 colors, one simple shape or SVG element, lots of empty space. Text must be readable on a phone thumbnail.
+Tell the user open it in a browser and screenshot it (or render it to PNG if a headless browser is available).
+Step 6 — Trailer (5-trailer.md)
+
+A 45–60 second reeltrailer script (~120 words) hook in the first 3 seconds, the episode's tension, stop before the payoff, end with «قسمت کامل رو گوش بده». Add one-line on-screen text suggestions.
+
+Step 7 — Telegram post (6-telegram.md)
+
+~80 words hook line, 2–3 short lines of value, link placeholder [لینک].
+
+Step 8 — Self-check, then reply
+
+Before finishing, check every file
+
+[ ] No fact that is missing from 0-notes.md
+[ ] No ads, sponsors or discount codes
+[ ] Script is 2,400–2,800 words and starts with the hook, not a greeting
+[ ] None of the AI Persian phrases below appear
+[ ] Every tweet's first line works as a hook on its own
+
+Final reply to the user (short, in Persian) the folder name, the ⭐ title, word count of the script, and anything the user must check (e.g. short source, placeholders).
+
+Persian style guide — sound human, not AI
+Write the way a smart friend TALKS spoken register (می‌خوام، نمی‌دونم، یه، اینجوری), short sentences, one idea per sentence.
+Talk TO the listener with «تو», not «شما» or «ما».
+Concrete beats abstract a name, a number, a scene in every paragraph.
+Translate meaning, not words. Rebuild English sentences in Persian order. Avoid translation calques «توسط»، «در حالی که» (for while), «این یک واقعیت است که»، «به عنوان یک…».
+Vary sentence length. Ask real questions. Allow a little humor if the source allows it.
+
+Never use (typical AI Persian) «در دنیای امروز»، «در عصر حاضر»، «بیایید با هم…»، «سفری به…»، «شایان ذکر است»، «لازم به ذکر است»، «در نهایت می‌توان گفت»، «نه تنها… بلکه…»، «کلید موفقیت»، «گنجینه‌ای از»، «به طور کلی»، «همان‌طور که می‌دانید»، «جادوی…»، «دنیای شگفت‌انگیز…» Also avoid groups of three adjectives, em dashes (—) in Persian text, and ending paragraphs with a moral lesson.
