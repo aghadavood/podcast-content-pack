@@ -4,6 +4,7 @@ Turn one source (article, transcript, podcast text, PDF, or URL) into a publish-
 
 ## What's inside
 
+- `OpenCode-Guide-NuNBNRuZ.pdf` — Persian step-by-step guide (free from the «نون به نرخ روز» group): from a YouTube video to a complete podcast episode using OpenCode, this skill, and a free model.
 - `podcast-skill.txt` — the reusable skill/instructions. Give it a source and it produces the whole pack, based only on that source (no invented facts, no ads).
 - `episode-legora-yc-story/` — a complete worked example: the Legora / Y Combinator episode produced with the skill.
 
